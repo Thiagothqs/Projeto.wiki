@@ -1,0 +1,1 @@
+![](https://github.com/jccr2017/MeuEmpregado/raw/master/Imagens/Imagem_Diagrama.jpg)
