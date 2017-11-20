@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/jccr2017/MeuEmpregado/master/Imagens/UseCase%20Diagram0.jpg)
